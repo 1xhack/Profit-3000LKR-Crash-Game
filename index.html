@@ -1,0 +1,798 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Crash 3000 LKR Profit Plan</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html,body{
+    width:100%;
+    overflow-x:hidden;
+    background:#050816;
+    color:white;
+}
+
+/* BACKGROUND */
+
+body::before{
+    content:'';
+    position:fixed;
+    width:100%;
+    height:100%;
+    background:
+    radial-gradient(circle at top right,#ff000020,transparent 25%),
+    radial-gradient(circle at bottom left,#0066ff20,transparent 25%);
+    z-index:-1;
+}
+
+/* CONTAINER */
+
+.container{
+    width:100%;
+    max-width:1400px;
+    margin:auto;
+    padding:12px;
+}
+
+/* TOP */
+
+.topbar{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin-bottom:18px;
+}
+
+.logo{
+    font-size:42px;
+    font-weight:800;
+    letter-spacing:2px;
+}
+
+.logo span{
+    color:#1ea7ff;
+}
+
+/* HERO */
+
+.hero{
+    background:linear-gradient(135deg,#0d1329,#101d45);
+    border-radius:24px;
+    border:1px solid #22467f;
+    padding:22px;
+    box-shadow:0 0 30px rgba(0,0,0,0.5);
+    position:relative;
+    overflow:hidden;
+}
+
+.hero::before{
+    content:'';
+    position:absolute;
+    width:350px;
+    height:350px;
+    background:#ff000015;
+    border-radius:50%;
+    top:-140px;
+    right:-100px;
+    filter:blur(60px);
+}
+
+/* TITLE */
+
+.title{
+    text-align:center;
+    margin-bottom:28px;
+}
+
+.title h1{
+    font-size:42px;
+    line-height:1.1;
+    font-weight:800;
+}
+
+.title h1 span{
+    color:#ffc400;
+}
+
+.title p{
+    margin-top:10px;
+    color:#9ab4ff;
+    font-size:15px;
+}
+
+/* SESSION */
+
+.sessions{
+    display:grid;
+    grid-template-columns:1fr;
+    gap:18px;
+}
+
+.card{
+    background:linear-gradient(180deg,#101a35,#091223);
+    border-radius:22px;
+    padding:20px;
+    border:1px solid #24457a;
+    position:relative;
+    overflow:hidden;
+}
+
+.card::before{
+    content:'';
+    position:absolute;
+    width:180px;
+    height:180px;
+    background:#1ea7ff10;
+    border-radius:50%;
+    top:-70px;
+    right:-70px;
+}
+
+.card h2{
+    font-size:24px;
+    margin-bottom:5px;
+}
+
+.session{
+    color:#ffc400;
+    font-size:13px;
+    font-weight:600;
+    margin-bottom:18px;
+}
+
+.row{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:14px 0;
+    border-bottom:1px solid #1d2f57;
+    font-size:14px;
+}
+
+.row:last-child{
+    border:none;
+}
+
+.value{
+    color:#39ff88;
+    font-weight:700;
+}
+
+/* SECTION TITLE */
+
+.section-title{
+    text-align:center;
+    margin:35px 0 18px;
+    font-size:26px;
+    font-weight:700;
+}
+
+/* STRATEGY */
+
+.strategy{
+    display:grid;
+    grid-template-columns:1fr;
+    gap:18px;
+}
+
+.strategy-box{
+    background:#0e1730;
+    border-radius:20px;
+    padding:20px;
+    border:1px solid #1f3f72;
+}
+
+.strategy-box h3{
+    color:#1ea7ff;
+    margin-bottom:16px;
+    font-size:22px;
+}
+
+.strategy-box ul{
+    list-style:none;
+}
+
+.strategy-box ul li{
+    margin:14px 0;
+    line-height:1.7;
+    color:#d9e2ff;
+    font-size:14px;
+}
+
+/* RECOVERY */
+
+.danger{
+    margin-top:20px;
+    background:linear-gradient(135deg,#2a0000,#160000);
+    border:1px solid #ff3d3d;
+}
+
+.danger h3{
+    color:#ff5858;
+}
+
+/* TABLE */
+
+.summary{
+    width:100%;
+    overflow-x:auto;
+    border-radius:16px;
+}
+
+table{
+    width:100%;
+    min-width:600px;
+    border-collapse:collapse;
+}
+
+th{
+    background:#132448;
+    color:#1ea7ff;
+    padding:15px;
+    font-size:14px;
+}
+
+td{
+    background:#0b1328;
+    padding:15px;
+    text-align:center;
+    border-bottom:1px solid #1b315d;
+    font-size:14px;
+}
+
+.profit{
+    color:#39ff88;
+    font-weight:700;
+}
+
+/* TIPS */
+
+.tips{
+    display:grid;
+    grid-template-columns:1fr;
+    gap:16px;
+}
+
+.tip{
+    background:#0d1730;
+    border:1px solid #1f3f72;
+    border-radius:18px;
+    padding:18px;
+    text-align:center;
+}
+
+.tip h4{
+    color:#ffc400;
+    margin-bottom:10px;
+}
+
+/* COMMUNITY */
+
+.community-section{
+    margin-top:40px;
+}
+
+.community-card{
+    background:linear-gradient(135deg,#0d1630,#09111f);
+    border:1px solid #214b8b;
+    border-radius:24px;
+    padding:20px;
+}
+
+.community-card h2{
+    text-align:center;
+    font-size:28px;
+    margin-bottom:20px;
+}
+
+.intro{
+    font-size:16px;
+    line-height:1.8;
+    color:#dce6ff;
+    margin-bottom:22px;
+}
+
+.verify-box{
+    background:#101c36;
+    border:1px solid #214274;
+    border-radius:18px;
+    padding:18px;
+    margin-bottom:22px;
+}
+
+.verify-box h3{
+    color:#00ff95;
+    margin-bottom:10px;
+}
+
+.verify-box p{
+    line-height:1.7;
+    color:#dce5ff;
+    font-size:14px;
+}
+
+/* PROMO */
+
+.promo-box{
+    background:linear-gradient(135deg,#3900ff,#9300ff);
+    border-radius:22px;
+    padding:24px;
+    text-align:center;
+    margin-bottom:22px;
+}
+
+.promo-box h3{
+    font-size:24px;
+    margin-bottom:16px;
+}
+
+.promo-code{
+    width:100%;
+    background:white;
+    color:#5200ff;
+    border-radius:16px;
+    padding:16px;
+    font-size:28px;
+    font-weight:800;
+    margin-bottom:15px;
+    word-break:break-word;
+}
+
+.promo-box p{
+    font-size:15px;
+}
+
+/* LINKS */
+
+.links-grid{
+    display:grid;
+    grid-template-columns:1fr;
+    gap:15px;
+}
+
+.link-card{
+    background:#101c35;
+    border:1px solid #24467e;
+    border-radius:18px;
+    padding:18px;
+    text-decoration:none;
+    color:white;
+    text-align:center;
+    font-size:14px;
+    font-weight:600;
+    word-break:break-word;
+    transition:0.3s;
+}
+
+.link-card:hover{
+    transform:translateY(-4px);
+    background:#13244a;
+}
+
+/* FOOTER */
+
+.footer{
+    margin-top:35px;
+    text-align:center;
+}
+
+.telegram{
+    font-size:28px;
+    font-weight:800;
+    word-break:break-word;
+}
+
+.telegram span{
+    color:#1ea7ff;
+}
+
+.btn{
+    display:block;
+    width:100%;
+    margin-top:18px;
+    padding:15px;
+    border-radius:50px;
+    background:linear-gradient(135deg,#1ea7ff,#005eff);
+    color:white;
+    text-decoration:none;
+    font-weight:700;
+    text-align:center;
+}
+
+/* DESKTOP */
+
+@media(min-width:768px){
+
+    .container{
+        padding:20px;
+    }
+
+    .hero{
+        padding:35px;
+    }
+
+    .title h1{
+        font-size:65px;
+    }
+
+    .title p{
+        font-size:18px;
+    }
+
+    .sessions{
+        grid-template-columns:repeat(3,1fr);
+    }
+
+    .strategy{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .tips{
+        grid-template-columns:repeat(4,1fr);
+    }
+
+    .links-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .community-card{
+        padding:35px;
+    }
+
+    .community-card h2{
+        font-size:38px;
+    }
+
+    .promo-code{
+        display:inline-block;
+        width:auto;
+        padding:18px 35px;
+        font-size:42px;
+    }
+
+    .telegram{
+        font-size:42px;
+    }
+
+    .btn{
+        display:inline-block;
+        width:auto;
+        padding:15px 40px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- TOP -->
+
+    <div class="topbar">
+        <div class="logo">1X<span>BET</span></div>
+    </div>
+
+    <!-- MAIN -->
+
+    <div class="hero">
+
+        <!-- TITLE -->
+
+        <div class="title">
+            <h1>CRASH <span>3000 LKR</span><br>PROFIT PLAN</h1>
+            <p>Daily Low Risk Strategy UI</p>
+        </div>
+
+        <!-- SESSION -->
+
+        <div class="sessions">
+
+            <div class="card">
+
+                <h2>☀ Morning</h2>
+                <div class="session">SESSION 1</div>
+
+                <div class="row">
+                    <span>Target Profit</span>
+                    <span class="value">1000 LKR</span>
+                </div>
+
+                <div class="row">
+                    <span>Bet Amount</span>
+                    <span class="value">1000 LKR</span>
+                </div>
+
+                <div class="row">
+                    <span>Cash Out</span>
+                    <span class="value">1.20x</span>
+                </div>
+
+                <div class="row">
+                    <span>Bets Per Session</span>
+                    <span class="value">5 Bets</span>
+                </div>
+
+            </div>
+
+            <div class="card">
+
+                <h2>🌤 Afternoon</h2>
+                <div class="session">SESSION 2</div>
+
+                <div class="row">
+                    <span>Target Profit</span>
+                    <span class="value">1000 LKR</span>
+                </div>
+
+                <div class="row">
+                    <span>Bet Amount</span>
+                    <span class="value">1000 LKR</span>
+                </div>
+
+                <div class="row">
+                    <span>Cash Out</span>
+                    <span class="value">1.20x</span>
+                </div>
+
+                <div class="row">
+                    <span>Bets Per Session</span>
+                    <span class="value">5 Bets</span>
+                </div>
+
+            </div>
+
+            <div class="card">
+
+                <h2>🌙 Night</h2>
+                <div class="session">SESSION 3</div>
+
+                <div class="row">
+                    <span>Target Profit</span>
+                    <span class="value">1000 LKR</span>
+                </div>
+
+                <div class="row">
+                    <span>Bet Amount</span>
+                    <span class="value">1000 LKR</span>
+                </div>
+
+                <div class="row">
+                    <span>Cash Out</span>
+                    <span class="value">1.20x</span>
+                </div>
+
+                <div class="row">
+                    <span>Bets Per Session</span>
+                    <span class="value">5 Bets</span>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- STRATEGY -->
+
+        <div class="section-title">
+            Normal Play Strategy
+        </div>
+
+        <div class="strategy">
+
+            <div class="strategy-box">
+
+                <h3>Setup</h3>
+
+                <ul>
+                    <li>✅ Bet Amount = 1000 LKR</li>
+                    <li>✅ Cash Out = 1.20x</li>
+                    <li>✅ Profit Per Win = 200 LKR</li>
+                    <li>✅ 5 Wins = 1000 LKR</li>
+                </ul>
+
+            </div>
+
+            <div class="strategy-box">
+
+                <h3>How It Works</h3>
+
+                <ul>
+                    <li>🎯 Bet 1000 LKR</li>
+                    <li>🎯 Cash Out at 1.20x</li>
+                    <li>🎯 Each Win = 200 LKR</li>
+                    <li>🎯 Move To Next Session After Target</li>
+                </ul>
+
+            </div>
+
+        </div>
+
+        <!-- RECOVERY -->
+
+        <div class="strategy-box danger">
+
+            <h3>Loss Recovery Plan</h3>
+
+            <ul>
+                <li>⚠️ If 1 Loss Happens → -1000 LKR</li>
+                <li>⚠️ Recovery Cash Out = 1.33x</li>
+                <li>⚠️ Need 3 Wins To Recover</li>
+                <li>⚠️ Return To Normal After Recovery</li>
+            </ul>
+
+        </div>
+
+        <!-- TABLE -->
+
+        <div class="section-title">
+            Plan Summary
+        </div>
+
+        <div class="summary">
+
+            <table>
+
+                <tr>
+                    <th>Mode</th>
+                    <th>Bet</th>
+                    <th>Cashout</th>
+                    <th>Profit</th>
+                    <th>Target</th>
+                </tr>
+
+                <tr>
+                    <td>Normal</td>
+                    <td>1000</td>
+                    <td>1.20x</td>
+                    <td class="profit">200</td>
+                    <td>1000</td>
+                </tr>
+
+                <tr>
+                    <td>Recovery</td>
+                    <td>1000</td>
+                    <td>1.33x</td>
+                    <td class="profit">333</td>
+                    <td>Recover</td>
+                </tr>
+
+            </table>
+
+        </div>
+
+        <!-- TIPS -->
+
+        <div class="section-title">
+            Important Tips
+        </div>
+
+        <div class="tips">
+
+            <div class="tip">
+                <h4>🎯 Discipline</h4>
+                <p>Stick to the strategy.</p>
+            </div>
+
+            <div class="tip">
+                <h4>💰 Recovery</h4>
+                <p>Never increase bet amount.</p>
+            </div>
+
+            <div class="tip">
+                <h4>🛑 Stop Loss</h4>
+                <p>Stop after 2 losses.</p>
+            </div>
+
+            <div class="tip">
+                <h4>☕ Breaks</h4>
+                <p>Take breaks between sessions.</p>
+            </div>
+
+        </div>
+
+        <!-- COMMUNITY -->
+
+        <section class="community-section">
+
+            <div class="community-card">
+
+                <h2>💎 BET with NISHAN</h2>
+
+                <p class="intro">
+
+                    Hello Billionaires 🪙<br><br>
+
+                    මේ තියෙන්නේ දවසකට අඩු Risk එකකින්
+                    1000+ Profit කරන්න පුළුවන් Master Plan එක 🔥
+
+                </p>
+
+                <div class="verify-box">
+
+                    <h3>✈️ විශ්වාසයි 100%</h3>
+
+                    <p>
+                        Discipline එකත් එක්ක strategy එක follow කරලා
+                        consistent profit ගන්න.
+                    </p>
+
+                </div>
+
+                <div class="promo-box">
+
+                    <h3>🎁 Official Promo Code</h3>
+
+                    <div class="promo-code">
+                        CEYLONVIP
+                    </div>
+
+                    <p>
+                        Registration කරනකොට promocode එක use කරන්න.
+                    </p>
+
+                </div>
+
+                <!-- LINKS -->
+
+                <div class="links-grid">
+
+                    <a href="https://reffpa.com/L?tag=d_5372812m_97c_&site=5372812&ad=97&r=registration" target="_blank" class="link-card">
+                        🔗 Registration Link
+                    </a>
+
+                    <a href="https://www.nishan1xbet.com" target="_blank" class="link-card">
+                        🌐 www.nishan1xbet.com
+                    </a>
+
+                    <a href="https://chat.whatsapp.com/IWaxne3rYK5gBeATVPVtZ" target="_blank" class="link-card">
+                        💬 WhatsApp Group
+                    </a>
+
+                    <a href="https://wa.me/94711312884?text=bet%20deposit%20can" target="_blank" class="link-card">
+                        📲 Deposit Agent
+                    </a>
+
+                    <a href="https://t.me/nishan_srilanka" target="_blank" class="link-card">
+                        ✈️ Telegram Channel
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- FOOTER -->
+
+        <div class="footer">
+
+            <div class="telegram">
+                @<span>nishan_srilanka</span>
+            </div>
+
+            <a href="#" class="btn">
+                START PLAYING
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
